@@ -6,3 +6,4 @@ KPIs
 add dark mode
 payment details
 credit card detaiks
+add 10  shets
