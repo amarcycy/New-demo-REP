@@ -4,3 +4,5 @@ number format
 monthly trandline
 KPIs 
 add dark mode
+payment details
+credit card detaiks
